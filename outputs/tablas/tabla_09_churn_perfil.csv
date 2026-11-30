@@ -1,0 +1,16 @@
+﻿,tipo,nulos_pct,distintos,rol
+edad,float32,7.416125,57,numérica
+suscripcion_prime,int64,0.0,2,numérica
+n_sesiones,float32,0.0,17,numérica
+tasa_rebote,float32,2.3616249999999996,60,numérica
+duracion_promedio_sesion,float32,3.111875,13035,numérica
+paginas_promedio,float32,3.1196249999999996,473,numérica
+pct_movil,float32,2.9533750000000003,59,numérica
+n_ordenes,float32,0.0,13,numérica
+gasto_total,float32,0.0,311090,numérica
+ticket_promedio,float32,17.5625,343595,numérica
+dias_envio_prom,float32,15.298875,225,numérica
+tasa_devoluciones,float32,15.298875,28,numérica
+calificacion_prom,float32,17.598,86,numérica
+canal_adquisicion,object,0.0,6,categórica
+riesgo_abandono,int64,0.0,3,objetivo

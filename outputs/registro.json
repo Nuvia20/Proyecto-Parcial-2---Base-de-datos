@@ -1,0 +1,311 @@
+{
+ "figuras": [
+  {
+   "n": 1,
+   "key": "fraud_objetivo",
+   "caption": "Distribución de la variable objetivo `is_fraud` (Fraude financiero)"
+  },
+  {
+   "n": 2,
+   "key": "fraud_nulos",
+   "caption": "Porcentaje de valores nulos por variable (Fraude financiero)"
+  },
+  {
+   "n": 3,
+   "key": "fraud_histogramas",
+   "caption": "Histogramas de variables numéricas, recortados a p1-p99 (Fraude financiero)"
+  },
+  {
+   "n": 4,
+   "key": "fraud_correlacion",
+   "caption": "Matriz de correlación de Spearman (Fraude financiero)"
+  },
+  {
+   "n": 5,
+   "key": "fraud_boxplots",
+   "caption": "Variables más asociadas al objetivo, por clase (Fraude financiero)"
+  },
+  {
+   "n": 6,
+   "key": "fraud_cat_moneda",
+   "caption": "Proporción de `is_fraud` por `moneda` (Fraude financiero)"
+  },
+  {
+   "n": 7,
+   "key": "fraud_cat_dispositivo",
+   "caption": "Proporción de `is_fraud` por `dispositivo` (Fraude financiero)"
+  },
+  {
+   "n": 8,
+   "key": "fraud_cat_categoria_mcc",
+   "caption": "Proporción de `is_fraud` por `categoria_mcc` (Fraude financiero)"
+  },
+  {
+   "n": 9,
+   "key": "fraud_cat_pais",
+   "caption": "Proporción de `is_fraud` por `pais` (Fraude financiero)"
+  },
+  {
+   "n": 10,
+   "key": "fraud_cat_segmento",
+   "caption": "Proporción de `is_fraud` por `segmento` (Fraude financiero)"
+  },
+  {
+   "n": 11,
+   "key": "fraude_pr_curves",
+   "caption": "Curvas Precision-Recall de los tres modelos en el conjunto de prueba (fraude)"
+  },
+  {
+   "n": 12,
+   "key": "fraude_interacciones",
+   "caption": "Top-10 interacciones entre variables aprendidas por XGBoost (fraude)"
+  },
+  {
+   "n": 13,
+   "key": "fraude_barrido_umbral",
+   "caption": "Barrido de umbral de XGBoost: recall objetivo 80 % y FPR máximo 1.5 % (líneas punteadas)"
+  },
+  {
+   "n": 14,
+   "key": "fraude_nn_loss",
+   "caption": "Curvas train_loss vs val_loss de la Red Neuronal; ruido de etiqueta ≈1.5 % (fraude)"
+  },
+  {
+   "n": 15,
+   "key": "fraude_xgb_curva",
+   "caption": "Curva de aprendizaje de XGBoost (learning_rate=0.05) para fraude"
+  },
+  {
+   "n": 16,
+   "key": "churn_objetivo",
+   "caption": "Distribución de la variable objetivo `riesgo_abandono` (Abandono e-commerce)"
+  },
+  {
+   "n": 17,
+   "key": "churn_nulos",
+   "caption": "Porcentaje de valores nulos por variable (Abandono e-commerce)"
+  },
+  {
+   "n": 18,
+   "key": "churn_histogramas",
+   "caption": "Histogramas de variables numéricas, recortados a p1-p99 (Abandono e-commerce)"
+  },
+  {
+   "n": 19,
+   "key": "churn_correlacion",
+   "caption": "Matriz de correlación de Spearman (Abandono e-commerce)"
+  },
+  {
+   "n": 20,
+   "key": "churn_boxplots",
+   "caption": "Variables más asociadas al objetivo, por clase (Abandono e-commerce)"
+  },
+  {
+   "n": 21,
+   "key": "churn_cat_canal_adquisicion",
+   "caption": "Proporción de `riesgo_abandono` por `canal_adquisicion` (Abandono e-commerce)"
+  },
+  {
+   "n": 22,
+   "key": "churn_b1_importancia_fig",
+   "caption": "Importancia por permutación para la clase Riesgo Medio (abandono)"
+  },
+  {
+   "n": 23,
+   "key": "churn_b2_scree",
+   "caption": "Scree plot y varianza acumulada del PCA (abandono)"
+  },
+  {
+   "n": 24,
+   "key": "churn_b2_f1",
+   "caption": "Macro F1 de Regresión Logística y XGBoost: variables completas vs 5 PCs (abandono)"
+  },
+  {
+   "n": 25,
+   "key": "churn_b3_fn_canal_fig",
+   "caption": "Tasa de falsos negativos de abandono Alto por canal, XGBoost (rojo = canal más alto)"
+  },
+  {
+   "n": 26,
+   "key": "energy_objetivo",
+   "caption": "Distribución de la variable objetivo `clase_carga` (Red eléctrica)"
+  },
+  {
+   "n": 27,
+   "key": "energy_nulos",
+   "caption": "Porcentaje de valores nulos por variable (Red eléctrica)"
+  },
+  {
+   "n": 28,
+   "key": "energy_histogramas",
+   "caption": "Histogramas de variables numéricas, recortados a p1-p99 (Red eléctrica)"
+  },
+  {
+   "n": 29,
+   "key": "energy_correlacion",
+   "caption": "Matriz de correlación de Spearman (Red eléctrica)"
+  },
+  {
+   "n": 30,
+   "key": "energy_boxplots",
+   "caption": "Variables más asociadas al objetivo, por clase (Red eléctrica)"
+  },
+  {
+   "n": 31,
+   "key": "energy_cat_zona",
+   "caption": "Proporción de `clase_carga` por `zona` (Red eléctrica)"
+  },
+  {
+   "n": 32,
+   "key": "energia_nn_loss",
+   "caption": "Curvas train_loss vs val_loss de la Red Neuronal (red eléctrica)"
+  },
+  {
+   "n": 33,
+   "key": "energia_c1_fig",
+   "caption": "Recall y precisión de la clase Sobrecarga Crítica con T>30 °C en zonas industriales"
+  },
+  {
+   "n": 34,
+   "key": "energia_c2_loadings_fig",
+   "caption": "Mapa de calor de cargas del PCA (variables físicas, red eléctrica)"
+  },
+  {
+   "n": 35,
+   "key": "energia_c2_scatter",
+   "caption": "Proyección PC1-PC2 coloreada por clase de carga (PC con mayor separación: PC4)"
+  },
+  {
+   "n": 36,
+   "key": "energia_c3_fig",
+   "caption": "Error de clasificación y frecuencia de eventos críticos según antigüedad de la subestación"
+  }
+ ],
+ "tablas": [
+  {
+   "n": 1,
+   "key": "fraud_perfil",
+   "caption": "Perfil de variables (Fraude financiero)"
+  },
+  {
+   "n": 2,
+   "key": "fraud_descriptiva",
+   "caption": "Estadística descriptiva de variables numéricas (Fraude financiero)"
+  },
+  {
+   "n": 3,
+   "key": "fraude_prauc",
+   "caption": "A2 · PR-AUC en test por modelo y mejora frente a Regresión Logística (prevalencia=0.061)"
+  },
+  {
+   "n": 4,
+   "key": "fraude_segmentos",
+   "caption": "A2 · Tasa de fraude por combinación monto alto (≥P90) × madrugada (0-5h) × MCC de alto riesgo ['gaming', 'supermercado', 'restaurantes']"
+  },
+  {
+   "n": 5,
+   "key": "fraude_interacciones_tab",
+   "caption": "A2 · Top-10 interacciones de XGBoost"
+  },
+  {
+   "n": 6,
+   "key": "fraude_umbral",
+   "caption": "A1 · Umbral operativo (recall ≥ 80 % y FPR ≤ 1.5 %), elegido en validación y verificado en test; incluye 0.65 y 0.82"
+  },
+  {
+   "n": 7,
+   "key": "fraude_nn_historial",
+   "caption": "A3 · Historial por época de la Red Neuronal (fraude)"
+  },
+  {
+   "n": 8,
+   "key": "fraude_nn_resumen",
+   "caption": "A3 · Época óptima y época de inicio de sobreajuste (criterio: val_loss sube 3 épocas seguidas mientras train_loss baja)"
+  },
+  {
+   "n": 9,
+   "key": "churn_perfil",
+   "caption": "Perfil de variables (Abandono e-commerce)"
+  },
+  {
+   "n": 10,
+   "key": "churn_descriptiva",
+   "caption": "Estadística descriptiva de variables numéricas (Abandono e-commerce)"
+  },
+  {
+   "n": 11,
+   "key": "churn_resumen_modelos",
+   "caption": "Desempeño en test de los tres modelos (abandono, 3 clases)"
+  },
+  {
+   "n": 12,
+   "key": "churn_b1_univariado",
+   "caption": "B1 · Poder discriminante univariado de la clase Medio (AUC; 0.5 = sin poder)"
+  },
+  {
+   "n": 13,
+   "key": "churn_b1_importancia",
+   "caption": "B1 · Importancia por permutación para detectar clase Medio (AUC base uno-contra-resto=0.942)"
+  },
+  {
+   "n": 14,
+   "key": "churn_b2_varianza",
+   "caption": "B2 · Varianza explicada por componente principal (primeros 5 PCs: 58.8%)"
+  },
+  {
+   "n": 15,
+   "key": "churn_b2_degradacion",
+   "caption": "B2 · Macro F1 con todas las variables vs solo 5 componentes principales"
+  },
+  {
+   "n": 16,
+   "key": "churn_b3_fn_canal",
+   "caption": "B3 · Falsos negativos de abandono Alto por canal de adquisición (test)"
+  },
+  {
+   "n": 17,
+   "key": "energy_perfil",
+   "caption": "Perfil de variables (Red eléctrica)"
+  },
+  {
+   "n": 18,
+   "key": "energy_descriptiva",
+   "caption": "Estadística descriptiva de variables numéricas (Red eléctrica)"
+  },
+  {
+   "n": 19,
+   "key": "energia_resumen_modelos",
+   "caption": "Desempeño en test (red eléctrica, 3 clases)"
+  },
+  {
+   "n": 20,
+   "key": "energia_nn_historial",
+   "caption": "Historial por época de la Red Neuronal (red eléctrica)"
+  },
+  {
+   "n": 21,
+   "key": "energia_c1",
+   "caption": "C1 · Recall y precisión de Sobrecarga Crítica con T>30 °C en zonas ['norte_industrial', 'bajio_manufactura'] (test)"
+  },
+  {
+   "n": 22,
+   "key": "energia_c2_loadings",
+   "caption": "C2 · Cargas (loadings) del PCA sobre voltaje, corriente, factor de potencia y temperatura"
+  },
+  {
+   "n": 23,
+   "key": "energia_c2_separacion",
+   "caption": "C2 · Varianza explicada y capacidad de cada PC para separar carga nominal de elevada"
+  },
+  {
+   "n": 24,
+   "key": "energia_c2_fisica",
+   "caption": "C2 · Correlación de las variables físicas y la potencia activa (V·I·FP) con el consumo"
+  },
+  {
+   "n": 25,
+   "key": "energia_c3",
+   "caption": "C3 · Subestaciones instaladas antes de 2005 vs modernas: error de clasificación y frecuencia de eventos críticos"
+  }
+ ]
+}

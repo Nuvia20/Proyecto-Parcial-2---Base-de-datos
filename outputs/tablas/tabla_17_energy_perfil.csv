@@ -1,0 +1,14 @@
+﻿,tipo,nulos_pct,distintos,rol
+voltaje_v,float32,7.422888888888888,3519,numérica
+corriente_a,float32,7.403266666666666,11400,numérica
+factor_potencia,float32,7.398044444444444,267,numérica
+temperatura_c,float32,0.5012666666666667,45818,numérica
+humedad_pct,float32,0.4954666666666666,12208,numérica
+velocidad_viento,float32,0.3209333333333333,30822,numérica
+capacidad_mw,float32,0.0,4,numérica
+antiguedad_sub,int64,0.0,30,numérica
+hora_dia,int64,0.0,24,numérica
+potencia_aparente_kva,float32,14.275199999999998,2885765,numérica
+potencia_activa_kw,float32,20.609066666666667,3209990,numérica
+zona,object,0.0,5,categórica
+clase_carga,int8,0.0,3,objetivo

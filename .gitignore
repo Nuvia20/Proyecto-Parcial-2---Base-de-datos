@@ -1,0 +1,7 @@
+data/raw/*.db
+data/processed/
+venv/
+tests/synth/*.db
+outputs.zip
+__pycache__/
+*.pyc

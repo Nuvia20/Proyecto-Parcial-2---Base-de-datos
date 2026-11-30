@@ -1,0 +1,22 @@
+{
+ "fraud": {
+  "lr_n_iter": 28,
+  "xgb_best_iter": 76,
+  "nn_best_epoch": 5,
+  "nn_divergence": 6,
+  "segundos": 330
+ },
+ "churn": {
+  "top_canal_FN": "organico",
+  "pca5_var": 0.5877602850570512,
+  "nn_best_epoch": 16,
+  "segundos": 444
+ },
+ "energy": {
+  "nn_best_epoch": 8,
+  "pc_sep": "PC4",
+  "p_error": 0.03432525159705571,
+  "p_crit": 0.0011701297564991459,
+  "segundos": 733
+ }
+}

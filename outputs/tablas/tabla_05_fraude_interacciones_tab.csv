@@ -1,0 +1,11 @@
+﻿,interaccion_media_abs
+monto_mxn × moneda_mxn,0.10474477
+log_monto_mxn × moneda_mxn,0.031619094
+score_buro × hora,0.020462295
+monto_mxn × hora,0.019634178
+score_buro × riesgo_historico,0.017796502
+score_buro × monto_mxn,0.01739218
+score_buro × intentos_pin,0.01597023
+riesgo_historico × monto_mxn,0.012862584
+riesgo_historico × hora,0.012815757
+score_buro × moneda_mxn,0.012580385

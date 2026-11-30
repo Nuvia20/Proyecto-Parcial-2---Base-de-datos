@@ -1,0 +1,141 @@
+{
+ "fintech_fraud": {
+  "clientes_filas_in": 502500,
+  "clientes_duplicados_eliminados": 2500,
+  "edad": {
+   "nulos_originales": 0,
+   "centinelas_a_NaN": 0,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 0
+  },
+  "ingreso_anual": {
+   "nulos_originales": 29455,
+   "centinelas_a_NaN": 7622,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 37077
+  },
+  "score_buro": {
+   "nulos_originales": 29789,
+   "centinelas_a_NaN": 7475,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 37264
+  },
+  "comercios_filas_in": 50250,
+  "comercios_duplicados_eliminados": 250,
+  "riesgo_historico": {
+   "nulos_originales": 2904,
+   "centinelas_a_NaN": 766,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 3670
+  },
+  "transacciones_filas_in": 4284000,
+  "transacciones_duplicados_eliminados": 84000,
+  "monto": {
+   "nulos_originales": 248859,
+   "centinelas_a_NaN": 62437,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 311296
+  },
+  "timestamps_invalidos": 0,
+  "filas_finales": 4200000,
+  "tasa_fraude": 0.06121666666666667
+ },
+ "ecommerce_churn_ltv": {
+  "usuarios_filas_in": 804000,
+  "usuarios_duplicados_eliminados": 4000,
+  "edad": {
+   "nulos_originales": 47380,
+   "centinelas_a_NaN": 11949,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 59329
+  },
+  "sesiones_filas_in": 3060000,
+  "sesiones_duplicados_eliminados": 60000,
+  "duracion_seg": {
+   "nulos_originales": 176851,
+   "centinelas_a_NaN": 44988,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 221839
+  },
+  "paginas_vistas": {
+   "nulos_originales": 177258,
+   "centinelas_a_NaN": 45027,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 222285
+  },
+  "ordenes_filas_in": 1530000,
+  "ordenes_duplicados_eliminados": 30000,
+  "total_pagado": {
+   "nulos_originales": 88344,
+   "centinelas_a_NaN": 22691,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 111035
+  },
+  "calificacion_estrellas": {
+   "nulos_originales": 88876,
+   "centinelas_a_NaN": 22583,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 111459
+  },
+  "filas_finales": 800000,
+  "distribucion_riesgo": {
+   "0": 385606,
+   "1": 263492,
+   "2": 150902
+  }
+ },
+ "smart_grid_energy": {
+  "subestaciones_filas_in": 200,
+  "subestaciones_duplicados_eliminados": 0,
+  "clima_filas_in": 808000,
+  "clima_duplicados_eliminados": 8000,
+  "temperatura_c": {
+   "nulos_originales": 47388,
+   "centinelas_a_NaN": 11962,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 59350
+  },
+  "humedad_pct": {
+   "nulos_originales": 47300,
+   "centinelas_a_NaN": 11937,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 59237
+  },
+  "clima_filas_sin_zona_descartadas": 47982,
+  "lecturas_filas_in": 4590000,
+  "lecturas_duplicados_eliminados": 90000,
+  "voltaje_v": {
+   "nulos_originales": 266207,
+   "centinelas_a_NaN": 67823,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 334030
+  },
+  "corriente_a": {
+   "nulos_originales": 265435,
+   "centinelas_a_NaN": 67712,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 333147
+  },
+  "factor_potencia": {
+   "nulos_originales": 265321,
+   "centinelas_a_NaN": 67591,
+   "fuera_de_rango_a_NaN": 0,
+   "nulos_finales": 332912
+  },
+  "zona_recuperada_desde_subestacion": 269439,
+  "zona_inconsistente_con_subestacion": 0,
+  "etiqueta": {
+   "modo": "consumo",
+   "q_elevada": 0.75,
+   "q_critica": 0.95,
+   "umbral_elevada": 153.307,
+   "umbral_critica": 199.86,
+   "distribucion": {
+    "0": 3374972,
+    "1": 900023,
+    "2": 225005
+   }
+  },
+  "filas_finales": 4500000
+ }
+}
